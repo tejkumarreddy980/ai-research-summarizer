@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Research Summarizer | Elite UI</title>
+    <meta name="description" content="World-class AI platform for professional research paper summarization.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <span>ResSummarize AI</span>
+        </div>
+
+        <nav class="nav-section">
+            <span class="nav-label">Menu</span>
+            <a href="#" class="nav-item active">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                Dashboard
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                My Library
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10"></path><path d="M18 20V4"></path><path d="M6 20v-4"></path></svg>
+                Analytics
+            </a>
+        </nav>
+
+        <nav class="nav-section history-list">
+            <span class="nav-label">Recent History</span>
+            <div class="history-item">Quantum Computing Efficiency...</div>
+            <div class="history-item">Neural Network Architectures...</div>
+            <div class="history-item">Sustainable Energy Storage...</div>
+            <div class="history-item">Graph Theory in Social...</div>
+        </nav>
+
+        <div class="nav-section">
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                Settings
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+        <header class="top-bar">
+            <div class="search-container">
+                <svg style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted);" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" class="search-input" placeholder="Search saved papers or topics...">
+            </div>
+            
+            <div class="user-profile">
+                <span style="font-size: 0.85rem; color: var(--text-secondary);">Dr. Alexander Wright</span>
+                <div class="user-avatar" id="avatar-img"></div>
+            </div>
+        </header>
+
+        <main class="content-area">
+            <!-- Hero -->
+            <section class="hero-section">
+                <h1>Synthesize Knowledge with AI</h1>
+                <p>Upload your research paper and let our LLMs distill it into clear, actionable insights.</p>
+            </section>
+
+            <!-- Input Grid -->
+            <div class="upload-grid" id="input-zone">
+                <div class="upload-card" id="drop-zone">
+                    <div class="upload-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    </div>
+                    <div class="upload-text">
+                        <h3>Drop PDF here</h3>
+                        <p>Limit 50MB per file • PDF, DOCX</p>
+                    </div>
+                </div>
+
+                <div class="input-card">
+                    <textarea class="text-area-input" id="paper-text" placeholder="Or paste the abstract / full text here..."></textarea>
+                    <button class="primary-btn" id="summarize-btn">Generate Summary</button>
+                </div>
+            </div>
+
+            <!-- Summary View (Hidden by default) -->
+            <div class="summary-container" id="summary-view">
+                <div class="summary-card">
+                    <div class="summary-header">
+                        <h2 class="summary-title" id="output-title">Summary: Computational Efficiency in Modern AI</h2>
+                        <div class="action-buttons">
+                            <button class="icon-btn" title="Copy to clipboard">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                            </button>
+                            <button class="icon-btn" title="Export PDF">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div id="summary-content" style="color: var(--text-secondary);">
+                        <!-- AI Content will inject here -->
+                    </div>
+                </div>
+
+                <h3 style="margin-bottom: 1.5rem; font-family: 'Outfit';">Recommended Similar Papers</h3>
+                <div class="recommendations-grid">
+                    <div class="rec-card">
+                        <span class="rec-tag">Machine Learning</span>
+                        <div class="rec-title">Optimizing Neural Networks for Low-Power Devices</div>
+                        <div class="rec-author">Chen, L. et al (2025)</div>
+                    </div>
+                    <div class="rec-card">
+                        <span class="rec-tag">AI Ethics</span>
+                        <div class="rec-title">Sustainability in Large Language Model Training</div>
+                        <div class="rec-author">Green, R. (2024)</div>
+                    </div>
+                    <div class="rec-card">
+                        <span class="rec-tag">Graph Theory</span>
+                        <div class="rec-title">Efficient Pathfinding in Dynamic Ad-Hoc Networks</div>
+                        <div class="rec-author">Saito, Y. (2025)</div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button class="primary-btn" id="reset-btn" style="background: var(--glass-bg); color: var(--text-primary); border: 1px solid var(--glass-border);">New Summary</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Loading State -->
+    <div class="loader-overlay" id="loader">
+        <div class="shimmer"></div>
+        <div class="loading-text">Analyzing Paper via LLM Nova-4...</div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

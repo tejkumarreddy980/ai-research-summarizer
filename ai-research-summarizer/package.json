@@ -1,0 +1,13 @@
+{
+  "name": "ai-research-summarizer",
+  "version": "1.0.0",
+  "description": "Premium AI Research Summarizer UI",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
